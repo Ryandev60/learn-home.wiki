@@ -39,3 +39,11 @@ En tant qu’utilisateur non connecté sur la page de connexion
 Je souhaite réinitialiser mon mot de passe afin d’en obtenir un nouveau
  
 Fonction valide si j’ai la possibilité de réinitialiser mon mot de passe
+
+## Fonctionnalité à développer selon la user story
+
+### Fonctionnalité US3
+
+La fonctionnalité à développer pour cette user story est une vérification de la validité des données saisies par l'utilisateur lors de la tentative de connexion.
+
+Si l'utilisateur ne remplit pas correctement les champs requis, un message d'erreur devrait apparaître sur la page de connexion pour l'inviter à corriger les champs nécessaires.
