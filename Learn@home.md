@@ -8,16 +8,14 @@
 
 ## User stories
 
-## User story 1
- 
+### User story 1
+
 En tant qu’utilisateur non connecté sur la page d’inscription
- 
 Je ne remplis pas correctement les champs afin de m’inscrire à l’application
- 
 Fonction valide si je reste sur la page d’inscription et que je suis invité à remplir les champs correctement
 
-## User story 2
- 
+### User story 2
+
 En tant qu’utilisateur non connecté sur la page d’inscription
 Je remplis correctement les champs afin de m’inscrire à l’application
 Fonction valide si je suis inscrit et que je suis redirigé vers la page du tableau de bords
