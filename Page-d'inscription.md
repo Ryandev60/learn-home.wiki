@@ -36,8 +36,9 @@ La fonctionnalité à développer pour cette user story est un processus d'inscr
 
 Une fois que l'utilisateur a soumis les informations d'inscription correctement, il devrait être redirigé vers la page du tableau de bord.
 
+## Diagramme de cas d'usage
 
-
+[signup.pdf](https://github.com/Ryandev60/learn-home/files/11304150/signup.pdf)
 
 
 
