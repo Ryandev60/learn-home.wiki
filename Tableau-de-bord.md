@@ -2,7 +2,7 @@
 
 ### Ordinateur 
 
-![dashboard-desktop](https://user-images.githubusercontent.com/85878925/233851567-22dd8f28-454b-4ec2-bc36-6f2d684f4b19.png)
+![dashboard-desktop](https://user-images.githubusercontent.com/85878925/233851823-36d3cd81-e236-4850-8cbc-352dc6fa7a29.png)
 
 ### Mobile
 
