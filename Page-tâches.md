@@ -21,8 +21,6 @@
 ##### Vue création de tâche
 
 ![task-create-student-desktop](https://user-images.githubusercontent.com/85878925/233853012-adc1b9f6-1fe7-445d-9b07-3460beb9fa8c.png)
-hes
-
 
 ### Bénévole
 
