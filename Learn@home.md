@@ -1,7 +1,7 @@
-# Page de connexion
+# Page d'inscription
 
-![signup-desktop](https://user-images.githubusercontent.com/85878925/233848927-4640befb-9a11-4511-8e54-56eb399a2863.png)
+## Maquettes 
+![signup-desktop](https://user-images.githubusercontent.com/85878925/233849538-367f00bb-bf1f-4beb-8701-5de6284bf52c.png)
 
-## Page d'inscription
 
-![signup-desktop](https://user-images.githubusercontent.com/85878925/233849096-4ce1ada1-d2b6-440e-a714-6e39d05ef680.png)
+![signup-mobile](https://user-images.githubusercontent.com/85878925/233849592-5ad08de1-f432-4920-8992-105cd370a50d.png)
