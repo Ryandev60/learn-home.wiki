@@ -57,3 +57,8 @@ Une fois que l'utilisateur a soumis les informations de connexion correctes, il 
 ### Fonctionnalité #US5
 
 La fonctionnalité à développer pour cette user story est un processus de réinitialisation de mot de passe pour permettre à l'utilisateur de réinitialiser son mot de passe s'il l'a oublié ou s'il souhaite le changer.
+
+## Diagramme de cas d'utilisation
+
+![login](https://user-images.githubusercontent.com/85878925/233851430-dac3dc4f-0b65-4b6c-ba64-fdb50e2c08ba.png)
+
