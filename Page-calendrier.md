@@ -57,6 +57,16 @@ La fonctionnalité à développer pour cette user story est une fonctionnalité 
 
 La fonctionnalité à développer pour cette user story est une fonctionnalité permettant à l'utilisateur de supprimer un événement qu’il à créé
 
+### Fonctionnalité #US16
+
+La fonctionnalité à développer pour cette user story est une fonctionnalité permettant à l'utilisateur d’inviter d’autres membres à un événement
+
+## Diagramme de cas d'usage
+
+![calendar](https://user-images.githubusercontent.com/85878925/233853914-becd7a5f-0d3e-4ca9-b530-c433986ec128.png)
+
+
+
 
 
 
