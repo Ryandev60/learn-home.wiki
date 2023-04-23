@@ -38,7 +38,8 @@ Une fois que l'utilisateur a soumis les informations d'inscription correctement,
 
 ## Diagramme de cas d'usage
 
-[signup.pdf](https://github.com/Ryandev60/learn-home/files/11304150/signup.pdf)
+![signup](https://user-images.githubusercontent.com/85878925/233850437-8ffd9c41-7856-43a1-9f8f-03373abb01fd.png)
+
 
 
 
