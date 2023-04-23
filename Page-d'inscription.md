@@ -1,5 +1,3 @@
-# Page d'inscription
-
 ## Maquettes 
 ![signup-desktop](https://user-images.githubusercontent.com/85878925/233849538-367f00bb-bf1f-4beb-8701-5de6284bf52c.png)
 
