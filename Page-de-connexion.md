@@ -19,25 +19,25 @@
 ### User story 3
 
 En tant qu’utilisateur non connecté sur la page de connexion
- 
+
 Je ne remplis pas correctement les champs afin de me connecter à l’application
- 
+
 Fonction valide si je reste sur la page de connexion et que je suis invité à remplir les champs correctement
- 
+
 ### User story 4
- 
+
 En tant qu’utilisateur non connecté sur la page de connexion
- 
+
 Je remplis correctement les champs afin de me connecter à l’application
- 
+
 Fonction valide si je suis redirigé sur le tableau de bords
  
 ### User story 5
- 
+
 En tant qu’utilisateur non connecté sur la page de connexion
- 
+
 Je souhaite réinitialiser mon mot de passe afin d’en obtenir un nouveau
- 
+
 Fonction valide si j’ai la possibilité de réinitialiser mon mot de passe
 
 ## Fonctionnalité à développer selon la user story
