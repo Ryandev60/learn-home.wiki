@@ -1,3 +1,5 @@
+# Présentation
+
 ## Besoin du client
 
 Le client voudrait une application pour aider les élèves en difficulté scolaire qui n'ont pas les moyens de se payer des cours particuliers. Cette application permettrait à ces élèves d'être accompagnés par un professeur bénévole qui leur assignerait des devoirs, planifierait des événements avec eux et communiquerait régulièrement avec eux.
