@@ -16,10 +16,6 @@ Pour la gestion de l'état de l'application
 
 Pour la communication avec l'API
 
-### Test unitaire Jest
-
-Pour s'assurer de la fiabilité et réduire considérablement les imprévus
-
 ## Back-end
 
 ### Node.js
@@ -35,4 +31,10 @@ Pour la gestion des routes et la création d'API RESTful.
 ### MongoDB
 
 Pour sa flexibilité et sa facilité d'utilisation avec Node.js.
+
+## Test unitaire
+
+### Jest
+
+Pour s'assurer de la fiabilité et réduire considérablement les imprévus
 
